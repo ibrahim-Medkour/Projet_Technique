@@ -1,0 +1,16 @@
+{
+    "hide-files.files": [
+        "prototype",
+        "README.md"
+    ],
+    "files.exclude": {
+        "**/.git": true,
+        "**/.svn": true,
+        "**/.hg": true,
+        "**/.jj": true,
+        "**/.DS_Store": true,
+        "**/Thumbs.db": true,
+        "prototype": true,
+        "README.md": true
+    }
+}
